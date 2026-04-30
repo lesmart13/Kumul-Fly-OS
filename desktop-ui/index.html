@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nothing-Inspired Desktop UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira+Stencil+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wallpaper" aria-hidden="true">
+    <div class="shape shape-a"></div>
+    <div class="shape shape-b"></div>
+    <div class="shape shape-c"></div>
+    <div class="noise"></div>
+  </div>
+
+  <main class="desktop-shell" role="application" aria-label="Desktop Interface">
+    <section class="desktop-main">
+      <div class="left-clock-panel">
+        <p class="clock-label">Local Time</p>
+        <h1 id="clock" class="clock-display">00:00</h1>
+      </div>
+
+      <aside class="widget-column" aria-label="Widgets">
+        <article class="widget widget-media">
+          <button class="pause-btn" aria-label="Pause media">
+            <span class="pause-bars" aria-hidden="true"></span>
+          </button>
+          <div class="media-text">
+            <span class="media-title">Wishes</span>
+            <span class="media-subtitle">Now Playing</span>
+          </div>
+        </article>
+
+        <article class="widget widget-system" aria-label="System widget">
+          <p class="system-headline">65% RAM</p>
+          <div class="dot-matrix" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </article>
+
+        <article class="widget widget-date" aria-label="Date widget">
+          <p class="date-day-number">04</p>
+          <p class="date-day-name">Sunday</p>
+        </article>
+
+        <article class="widget widget-battery" aria-label="Battery widget">
+          <div class="battery-visual" aria-hidden="true">
+            <span class="segment active"></span>
+            <span class="segment active"></span>
+            <span class="segment active"></span>
+            <span class="segment active"></span>
+            <span class="segment"></span>
+          </div>
+          <span class="battery-value" id="batteryText">80%</span>
+        </article>
+      </aside>
+    </section>
+
+    <footer class="desktop-footer">
+      <div class="user-cluster" aria-label="Users">
+        <button class="user-avatar" aria-label="User one">A</button>
+        <button class="user-avatar" aria-label="User two">B</button>
+      </div>
+
+      <nav class="dock" aria-label="Applications Dock">
+        <button class="dock-icon" aria-label="Search"><span>⌕</span></button>
+        <button class="dock-icon" aria-label="Files"><span>🗂</span></button>
+        <button class="dock-icon" aria-label="Music"><span>♪</span></button>
+        <button class="dock-icon" aria-label="Browser"><span>◉</span></button>
+        <button class="dock-icon" aria-label="Settings"><span>⚙</span></button>
+        <button class="dock-icon" aria-label="Media"><span>▶</span></button>
+      </nav>
+
+      <section class="control-panel" aria-label="Quick Controls">
+        <div class="volume-wrap">
+          <label for="volumeSlider" class="sr-only">Volume</label>
+          <input id="volumeSlider" type="range" min="0" max="100" value="56" />
+        </div>
+        <time class="control-time" id="controlTime">00:00</time>
+        <button class="expand-btn" aria-label="Expand controls">⌄</button>
+      </section>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

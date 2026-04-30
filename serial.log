@@ -1,0 +1,193 @@
+[serial] COM1 online
+Paradise Kumul booting...
+[gdt] ring0/ring3 segments installed
+[tss] loaded with ltr
+[idt] exceptions, IRQs, int80 installed
+[irq] PIC remapped to 0x20/0x28
+[pit] configured hz=100
+[FB] vbe info present but unsupported addr=0x00000000 w=80 h=25 bpp=0 model=0
+[FB] unsupported mode w=80 h=25 bpp=16 type=2
+Core subsystems initialized.
+Scheduler selected PID 1 (RT PID 1)
+Driver isolation: NET server registered in ring-3 model, PID=3
+AI hint intent=0 confidence=200
+Memory pressure level=0
+Allocated frame A=0x00400000 B=0x00401000
+Active slot=1
+Session continuity restored SID=0xABCDEF01 STATE=0x51A7E001
+[IPC-STATS] total=7 success=5 replay=1 authfail=1
+[ZT] checks=24 denied=10 trans(c/q/r)=2/1/0 states(t/c/q/r)=3/1/1/0
+[SANDBOX] checks=19 denied=1 allowed=18
+[CRYPTO] keyid=2 rotations=1 wrap=45 unwrap=185 fail=2
+[HEAL] detects=1 isolate=4 repair=4 rejoin=1 rollback=0
+[IMMUT] guards=4 denied=2 overlay=2 verify=11 manifest=11 fail=2 mfail=2 struct=1 seal=1 rollback=2 active=1 last=4 slot=0
+[AI-TELEM] events=51 drops=0 sched=23 mem=1 ipc=27
+[AI-SEC] score=8 tier=1 replay=1 authfail=1 badpayload=0 scope=127 policy=0 actions(t/o/c)=2/2/2 decay(c->t/t->o)=1/1 scopes(s/u/a)=1/0/3 adapt(+/-)=1/1
+[AI-SEC-POL] replay-tier=1 auth-tier=2 replay-score=15 auth-score=15
+[DRVSUPR] reg=4 act=4 fault=6 rst=5 quar=1 beat=3 active=3 qcount=1
+[PLATFORM] class=1 compute=80 mem=65536 caps=3
+[APPRT] launched=2 active=2 migrated=1 errors=0
+[DEVLINK] created=2 syncs=2 migrations=1 active=1 failed=0
+[HYBRID] sched=4 local=2 cloud=2 adapt=2
+[ECOPOL] hybrid-thr=50 mode=1 d/m/w/i=65/50/45/30
+[PERF] boot=3 fast=1 ram=3 cpu=95 gpu=100 ai=1 freq=50 saver=0 batt=255
+[DEVX] sdk=1 bundles=1 active=1 pkg(i/u/r)=1/1/1 api(reg/calls/adapt)=1/2/1 compat(l/w/b)=1/1/0
+[UIX] adaptive=1 profile=0 switch=2 input(g/v/c)=1/1/1 layout(apply/custom)=1/1 a11y(pass/check/assist)=1/2/1 policy(c/d/r/t)=12/2/1/110 modes(g/v/c)=1/1/1 a11yflags(h/r/s/f)=1/1/1/1
+[UPD9] bg(total/live/fail)=5/4/1 modular=4 rollback=1 ai(pass/fail)=4/1 gen=5 modules=3
+[ASSISTANT] checks=3 approved=2 denied=1 dry=1 executed=1
+[AI-PRIV] checks=101 raw=1 optout=2 feature=98 policy(f/r/m)=1/1/0
+[FS] obj=4 replay=2
+[FSW] persist=1 reject=1 size=4660
+[FSWSC] inval=1 auth=1
+[FSWTAIL] reject=1 preserve=1
+[FSWIPC] badpayload=1 replay=1
+[FSWIPCPOL] authfail=2
+[FS2] replay=0 rejected=5 compact=0 retain=0 trunc=0 corrupt=1
+[FSCOW] snaps=2 clones=1 merkle_ok=1 file_keys=1
+[MMPOL] guard_blk=2 wx_blk=1 press_trans=4 contracts=1
+[NETSERV] flows=1 denied=1 sends=17 drops=49 priv_blk=1
+[AI-LEARN] seqs=15 preds=16 optouts=1 budget_exc=5
+[HAL] dev_reg=1 irq_reg=1 irq_disp=1 ticks=3 dma=1 denied=1 io=0xABCD1234
+[INT80] traps=2 last_sc=80 last_rc=0xFFFFFFFF last_abi=0x00000000
+[usermode] proc scheduled pid=10
+[USERMODE-IPC] calls=5 authfail=1
+[USERMODE] launches=1 denied=2 bad_elf=0 exits=1 active=0 peak=1
+Self-test summary:
+[SELFTEST] cap: PASS
+[SELFTEST] vmm: PASS
+[SELFTEST] sched: PASS
+[SELFTEST] session: PASS
+[SELFTEST] syscall: PASS
+[SELFTEST] syscall-update: PASS
+[SELFTEST] syscall-negative: PASS
+[SELFTEST] proc-mem-isolation: PASS
+[SELFTEST] syscall-uaccess-invalid: PASS
+[SELFTEST] cross-proc-mem-reject: PASS
+[SELFTEST] cross-proc-stress: PASS
+[SELFTEST] syscall-uaccess-fuzz: PASS
+[SELFTEST] syscall-caller-pid: PASS
+[SELFTEST] sched-irq-context: PASS
+[SELFTEST] sched-single-running: PASS
+[SELFTEST] sched-pid-coherence: PASS
+[SELFTEST] int80-trap-path: PASS
+[SELFTEST] int80-abi-gate: PASS
+[SELFTEST] ipc-endpoint: PASS
+[SELFTEST] ipc-negative: PASS
+[SELFTEST] ipc-update-endpoint: PASS
+[SELFTEST] ipc-immut-status: PASS
+[SELFTEST] ipc-replay-negative: PASS
+[SELFTEST] ipc-policy: PASS
+[SELFTEST] ipc-audit-detail: PASS
+[SELFTEST] ipc-telemetry: PASS
+[SELFTEST] ai-telemetry: PASS
+[SELFTEST] ai-anomaly: PASS
+[SELFTEST] ai-response: PASS
+[SELFTEST] ai-decay: PASS
+[SELFTEST] ai-selective-contain: PASS
+[SELFTEST] ai-scope-policy: PASS
+[SELFTEST] ai-policy-intensity: PASS
+[SELFTEST] ai-policy-cooldown: PASS
+[SELFTEST] ai-adaptive-cooldown: PASS
+[SELFTEST] ai-adaptive-caps: PASS
+[SELFTEST] zero-trust-attest: PASS
+[SELFTEST] zero-trust-ttl: PASS
+[SELFTEST] zero-trust-stateflow: PASS
+[SELFTEST] zero-trust-enforce: PASS
+[SELFTEST] sandbox-strict: PASS
+[SELFTEST] enc-memstore: PASS
+[SELFTEST] self-heal: PASS
+[SELFTEST] immutable-core: PASS
+[SELFTEST] driver-supervisor: PASS
+[SELFTEST] syscall-ecosystem: PASS
+[SELFTEST] ipc-ecosystem: PASS
+[SELFTEST] syscall-ecosys-policy: PASS
+[SELFTEST] ipc-ecosys-policy: PASS
+[SELFTEST] platform-detect: PASS
+[SELFTEST] apprt-lifecycle: PASS
+[SELFTEST] devlink-continuity: PASS
+[SELFTEST] hybrid-placement: PASS
+[SELFTEST] perf-boot: PASS
+[SELFTEST] perf-ram: PASS
+[SELFTEST] perf-sched: PASS
+[SELFTEST] perf-ai-tune: PASS
+[SELFTEST] perf-energy: PASS
+[SELFTEST] devx-sdk: PASS
+[SELFTEST] devx-framework: PASS
+[SELFTEST] devx-pkgmgr: PASS
+[SELFTEST] devx-api: PASS
+[SELFTEST] devx-compat: PASS
+[SELFTEST] uix-adaptive: PASS
+[SELFTEST] uix-multimodal: PASS
+[SELFTEST] uix-layout: PASS
+[SELFTEST] uix-accessibility: PASS
+[SELFTEST] ipc-uix: PASS
+[SELFTEST] upd-bg-live: PASS
+[SELFTEST] upd-modular: PASS
+[SELFTEST] upd-rollback: PASS
+[SELFTEST] upd-ai-gate: PASS
+[SELFTEST] ipc-upd9: PASS
+[SELFTEST] assistant-policy: PASS
+[SELFTEST] ipc-assistant: PASS
+[SELFTEST] ai-privacy: PASS
+[SELFTEST] fs-object: PASS
+[SELFTEST] fs-journal: PASS
+[SELFTEST] fs-recovery: PASS
+[SELFTEST] fs-persist: PASS
+[SELFTEST] fs-crash-replay: PASS
+[SELFTEST] fs-journal-compact: PASS
+[SELFTEST] fs-write: PASS
+[SELFTEST] fs-write-negative: PASS
+[SELFTEST] fs-write-syscall-negative: PASS
+[SELFTEST] fs-write-tail-corrupt: PASS
+[SELFTEST] fs-write-ipc: PASS
+[SELFTEST] fs-write-ipc-negative: PASS
+[SELFTEST] fs-write-ipc-policy: PASS
+[SELFTEST] fs-cow-snapshot: PASS
+[SELFTEST] fs-cow-clone: PASS
+[SELFTEST] fs-merkle-verify: PASS
+[SELFTEST] fs-per-file-key: PASS
+[SELFTEST] mm-guard-pages: PASS
+[SELFTEST] mm-wxpolicy: PASS
+[SELFTEST] mm-pressure-levels: PASS
+[SELFTEST] mm-reclaim-contract: PASS
+[SELFTEST] mm-telemetry-feed: PASS
+[SELFTEST] net-cap-socket: PASS
+[SELFTEST] net-flow-denied: PASS
+[SELFTEST] net-send-recv: PASS
+[SELFTEST] net-rate-limit: PASS
+[SELFTEST] net-privacy-gate: PASS
+[SELFTEST] net-ipc: PASS
+[SELFTEST] ai-learn-sequence: PASS
+[SELFTEST] ai-prelaunch-predict: PASS
+[SELFTEST] ai-notif-policy: PASS
+[SELFTEST] ai-learn-optout: PASS
+[SELFTEST] ai-learn-budget: PASS
+[SELFTEST] hal-device-cap: PASS
+[SELFTEST] hal-irq-dispatch: PASS
+[SELFTEST] hal-timer-tick: PASS
+[SELFTEST] hal-sleep: PASS
+[SELFTEST] hal-dma-buffer: PASS
+[SELFTEST] hal-ipc: PASS
+[SELFTEST] elf-validate: PASS
+[SELFTEST] usermode-exec: PASS
+[SELFTEST] usermode-ring3-context: PASS
+[SELFTEST] usermode-as-teardown: PASS
+[SELFTEST] usermode-status: PASS
+[SELFTEST] usermode-ipc: PASS
+[SELFTEST] usermode-ipc-negative: PASS
+[SELFTEST] usermode-ipc-policy: PASS
+[SELFTEST] usermode-ipc-audit: PASS
+[SELFTEST] usermode-ipc-delta: PASS
+[SELFTEST] usermode-syscall: PASS
+[SELFTEST] usermode-syscall-negative: PASS
+[SELFTEST] usermode-syscall-policy: PASS
+[SELFTEST] usermode-syscall-audit: PASS
+[SELFTEST] usermode-deny-observe: PASS
+[SELFTEST] usermode-suspend: PASS
+[SELFTEST] usermode-suspend-negative: PASS
+[SELFTEST] usermode-resume: PASS
+[SELFTEST] usermode-resume-negative: PASS
+[SELFTEST] usermode-exit: PASS
+Paradise Kumul: gap-closing prototype online.
+[INSTALLER] selected=1 auto=1
+[DESKTOP] ready profile=1
